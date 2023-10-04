@@ -1,0 +1,21 @@
+Hướng dẫn chạy Lab 1: 
+
+
+• Bước 1: Cài đặt môi trường để chạy chương trình. Link hướng dẫn cài đặt
+môi trường: https://github.com/espressif/vscode-esp-idf-extension/ blob/master/docs/tutorial/install.md
+
+• Bước 2: Mở chương trình "Hello world" có sẵn. Chọn menu "View" và "Command
+Palette", sau đó nhập "ESP-IDF: Show Examples Projects", cuối cùng chọn "hello-
+world" và folder để lưu chương trình.
+• Bước 3: Setup cổng COM kết nối với mạch ESP32 và chọn giao thức UART.
+<img width="478" alt="lab1_1" src="https://github.com/Ahihik20/LAB_HE_THONG_NHUNG/assets/80274435/a87f989b-4555-4fb6-91b5-dd4749073254">
+• Bước 4: Chạy chương trình.
+<img width="486" alt="lab1_2" src="https://github.com/Ahihik20/LAB_HE_THONG_NHUNG/assets/80274435/b151abe6-35dc-477a-82ca-37d94b8fd029">
+Kết quả sau khi chạy chương trình:
+<img width="530" alt="lab1_3" src="https://github.com/Ahihik20/LAB_HE_THONG_NHUNG/assets/80274435/af0056c3-c68f-4e5a-9060-61d78a4c6a74">
+
+
+*Kết quả đạt được
+Sau khi hoàn thành bài lab, nhóm đã đạt được một số kết quả:
+• Hiểu biết rõ hơn về ESP32.
+• Biết cách cài đặt môi trường để chạy chương trình ESP32 trên Visual Studio Code.
