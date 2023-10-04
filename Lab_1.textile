@@ -1,8 +1,7 @@
 Hướng dẫn chạy Lab 1: "Link code":https://github.com/Ahihik20/LAB_HE_THONG_NHUNG/tree/main/LAB1/hello_world
 
 
-• Bước 1: Cài đặt môi trường để chạy chương trình. Link hướng dẫn cài đặt
-môi trường: https://github.com/espressif/vscode-esp-idf-extension/ blob/master/docs/tutorial/install.md
+• Bước 1: Cài đặt môi trường để chạy chương trình."Link hướng dẫn cài đặt môi trường": https://github.com/espressif/vscode-esp-idf-extension/ blob/master/docs/tutorial/install.md
 
 • Bước 2: Mở chương trình "Hello world" có sẵn. Chọn menu "View" và "Command
 Palette", sau đó nhập "ESP-IDF: Show Examples Projects", cuối cùng chọn "hello-
