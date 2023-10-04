@@ -1,4 +1,4 @@
-Hướng dẫn chạy Lab 1: 
+Hướng dẫn chạy Lab 1: "Link code":https://github.com/Ahihik20/LAB_HE_THONG_NHUNG/tree/main/LAB1/hello_world
 
 
 • Bước 1: Cài đặt môi trường để chạy chương trình. Link hướng dẫn cài đặt
